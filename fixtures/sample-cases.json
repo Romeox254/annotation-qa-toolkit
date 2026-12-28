@@ -1,0 +1,24 @@
+[
+  {
+    "id": "case-001",
+    "createdAt": "2026-12-28",
+    "projectTag": "rationale-qa",
+    "failureCategory": "weak-rationale",
+    "score": 2,
+    "prompt": "Explain why this SQL query is slow.",
+    "response": "The query does a full table scan on orders.",
+    "rationale": "Good answer.",
+    "flags": []
+  },
+  {
+    "id": "case-002",
+    "createdAt": "2026-12-28",
+    "projectTag": "rationale-qa",
+    "failureCategory": "none",
+    "score": 5,
+    "prompt": "Explain why this SQL query is slow.",
+    "response": "The query does a full table scan on orders because created_at is unindexed.",
+    "rationale": "The response accurately identifies the full table scan and directly links it to the missing index on created_at.",
+    "flags": []
+  }
+]
